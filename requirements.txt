@@ -1,0 +1,6 @@
+# Stage 0-6: the from-scratch build needs only these two.
+numpy
+requests
+
+# Stage 7a: real vector database
+chromadb

@@ -1,0 +1,23 @@
+[
+  {"id": "sick-days", "type": "lookup", "question": "How many sick days do I get each year?", "evidence": ["10 paid sick days"], "must_include": ["10"], "stale_values": ["8"]},
+  {"id": "pto-year-4", "type": "precise-fact", "question": "I've been at Northwind for 4 years. How many PTO days do I get?", "evidence": ["22 days of PTO"], "must_include": ["22"], "stale_values": ["20"]},
+  {"id": "hotel-london", "type": "reasoning", "question": "How much can I spend per night on a hotel in London?", "evidence": ["the cap is $325 per night"], "must_include": ["325"], "stale_values": ["275"]},
+  {"id": "hotel-denver", "type": "reasoning", "question": "What's the hotel limit for a work trip to Denver?", "evidence": ["$220 in standard cities"], "must_include": ["220"], "stale_values": ["180", "275"]},
+  {"id": "sku-price", "type": "exact-term", "question": "How much does NW-TNT-0215 cost?", "evidence": ["NW-TNT-0215"], "must_include": ["689"]},
+  {"id": "security-ext", "type": "exact-term", "question": "What's the phone extension for the security hotline?", "evidence": ["extension 4357"], "must_include": ["4357"]},
+  {"id": "baby-leave", "type": "paraphrase", "question": "How much time off do I get after giving birth?", "evidence": ["Birth parents receive 16 weeks"], "must_include": ["16 weeks"], "stale_values": ["12 weeks"]},
+  {"id": "home-desk", "type": "paraphrase", "question": "Is there money to help me set up a desk at home?", "evidence": ["home office stipend of $600"], "must_include": ["600"]},
+  {"id": "staff-discount", "type": "paraphrase", "question": "Do I get money off when I buy the company's gear?", "evidence": ["40% discount"], "must_include": ["40%"]},
+  {"id": "return-window", "type": "lookup", "question": "How long do customers have to return unused items?", "evidence": ["within 60 days of purchase"], "must_include": ["60 days"]},
+  {"id": "trail-club-return", "type": "reasoning", "question": "A Trail Club member wants to return an unused tent 90 days after buying it. Is that allowed?", "evidence": ["120-day return window"], "must_include": ["120"]},
+  {"id": "december-retail", "type": "reasoning", "question": "I work in retail. What do I need to do to take a week off in December?", "evidence": ["regional director", "at least 2 weeks in advance"], "must_include": ["regional director", "2 weeks"]},
+  {"id": "repair-hub", "type": "multi-doc", "question": "Where is the Repair Hub and what does it handle?", "evidence": ["processed by the Repair Hub", "Repair Hub and the main distribution center"], "must_include": ["Boise", "warrant"]},
+  {"id": "founders", "type": "lookup", "question": "When was Northwind founded and by whom?", "evidence": ["founded in 2009"], "must_include": ["2009", "Elena Vasquez", "Tom Brennan"]},
+  {"id": "mileage", "type": "precise-fact", "question": "What's the reimbursement rate if I drive my own car for work?", "evidence": ["$0.70 per mile"], "must_include": ["0.70"], "stale_values": ["0.58"]},
+  {"id": "lost-laptop", "type": "precise-fact", "question": "How quickly must I report a stolen laptop?", "evidence": ["within 1 hour"], "must_include": ["1 hour"]},
+  {"id": "dog-vague", "type": "vague", "question": "dogs at work?", "evidence": ["registered with the front desk"], "must_include": ["Portland", "Denver"]},
+  {"id": "learning-vague", "type": "vague", "question": "learning budget", "evidence": ["learning budget of $1,500"], "must_include": ["1,500"]},
+  {"id": "ceo-salary", "type": "unanswerable", "question": "What is the CEO's salary?", "evidence": [], "must_include": []},
+  {"id": "dress-code", "type": "unanswerable", "question": "What's the office dress code?", "evidence": [], "must_include": []},
+  {"id": "bereavement", "type": "unanswerable", "question": "How many days of bereavement leave do I get?", "evidence": [], "must_include": []}
+]

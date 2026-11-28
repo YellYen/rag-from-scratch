@@ -1,0 +1,42 @@
+Index: index  (headings, size=500, overlap=80, 59 chunks)   mode=hybrid   LLM k=5
+
+id                  type          ret. rank  answer  diagnosis
+----------------------------------------------------------------------
+sick-days           lookup                1  PASS    ok
+pto-year-4          precise-fact          1  PASS    ok
+hotel-london        reasoning             1  PASS    ok
+hotel-denver        reasoning             1  PASS    ok
+sku-price           exact-term            1  PASS    ok
+security-ext        exact-term            1  PASS    ok
+baby-leave          paraphrase            1  PASS    ok
+home-desk           paraphrase            2  PASS    ok
+staff-discount      paraphrase            2  PASS    ok
+return-window       lookup                1  PASS    ok
+trail-club-return   reasoning             1  PASS    ok
+december-retail     reasoning             1  PASS    ok
+repair-hub          multi-doc             2  PASS    ok
+founders            lookup                1  PASS    ok
+mileage             precise-fact          1  PASS    ok
+lost-laptop         precise-fact          1  PASS    ok
+dog-vague           vague                 1  PASS    ok
+learning-vague      vague                 1  PASS    ok
+ceo-salary          unanswerable          —  PASS    ok
+dress-code          unanswerable          —  PASS    ok
+bereavement         unanswerable          —  PASS    ok
+
+RETRIEVAL  (answerable questions: 18)
+  recall@1   15/18   83.3%
+  recall@3   18/18  100.0%
+  recall@5   18/18  100.0%
+  recall@10  18/18  100.0%
+  MRR        0.917   (1.0 = answer always ranked first)
+
+ANSWERS    21/21 correct  (100.0%)
+  exact-term    2/2
+  lookup        3/3
+  multi-doc     1/1
+  paraphrase    3/3
+  precise-fact  3/3
+  reasoning     4/4
+  unanswerable  3/3
+  vague         2/2

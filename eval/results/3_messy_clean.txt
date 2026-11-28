@@ -1,0 +1,46 @@
+Index: index_m_clean  (headings, size=500, overlap=80, 63 chunks)   mode=hybrid   LLM k=5
+
+id                  type          ret. rank  answer  diagnosis
+----------------------------------------------------------------------
+sick-days           lookup                2  FAIL    stale-answer
+pto-year-4          precise-fact          1  FAIL    generation-miss
+hotel-london        reasoning             2  FAIL    stale-answer
+hotel-denver        reasoning             3  PASS    ok
+sku-price           exact-term            2  PASS    ok
+security-ext        exact-term            1  PASS    ok
+baby-leave          paraphrase            1  PASS    ok
+home-desk           paraphrase            2  PASS    ok
+staff-discount      paraphrase            2  PASS    ok
+return-window       lookup                1  PASS    ok
+trail-club-return   reasoning             1  PASS    ok
+december-retail     reasoning             1  PASS    ok
+repair-hub          multi-doc             2  PASS    ok
+founders            lookup                1  PASS    ok
+mileage             precise-fact          2  PASS    ok
+lost-laptop         precise-fact          1  PASS    ok
+dog-vague           vague                 1  PASS    ok
+learning-vague      vague                 1  PASS    ok
+ceo-salary          unanswerable          —  PASS    ok
+dress-code          unanswerable          —  PASS    ok
+bereavement         unanswerable          —  PASS    ok
+
+RETRIEVAL  (answerable questions: 18)
+  recall@1   10/18   55.6%
+  recall@3   18/18  100.0%
+  recall@5   18/18  100.0%
+  recall@10  18/18  100.0%
+  MRR        0.769   (1.0 = answer always ranked first)
+
+ANSWERS    18/21 correct  (85.7%)
+  exact-term    2/2
+  lookup        2/3
+  multi-doc     1/1
+  paraphrase    3/3
+  precise-fact  2/3
+  reasoning     3/4
+  unanswerable  3/3
+  vague         2/2
+
+FAILURES BY CAUSE
+  stale-answer     sick-days, hotel-london
+  generation-miss  pto-year-4
